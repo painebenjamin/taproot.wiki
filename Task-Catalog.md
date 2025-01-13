@@ -1,25 +1,3 @@
-<p>18 tasks available with 172 models.</p>
-<ul>
-<li><a href="#echo">echo</a>: 1 model</li>
-<li><a href="#image-similarity">image-similarity</a>: 2 models</li>
-<li><a href="#text-similarity">text-similarity</a>: 1 model</li>
-<li><a href="#speech-enhancement">speech-enhancement</a>: 1 model</li>
-<li><a href="#image-interpolation">image-interpolation</a>: 2 models</li>
-<li><a href="#background-removal">background-removal</a>: 1 model</li>
-<li><a href="#super-resolution">super-resolution</a>: 2 models</li>
-<li><a href="#speech-synthesis">speech-synthesis</a>: 3 models</li>
-<li><a href="#audio-transcription">audio-transcription</a>: 9 models</li>
-<li><a href="#depth-detection">depth-detection</a>: 1 model</li>
-<li><a href="#line-detection">line-detection</a>: 4 models</li>
-<li><a href="#edge-detection">edge-detection</a>: 3 models</li>
-<li><a href="#pose-detection">pose-detection</a>: 2 models</li>
-<li><a href="#image-generation">image-generation</a>: 52 models</li>
-<li><a href="#video-generation">video-generation</a>: 23 models</li>
-<li><a href="#text-generation">text-generation</a>: 37 models</li>
-<li><a href="#visual-question-answering">visual-question-answering</a>: 14 models</li>
-<li><a href="#image-captioning">image-captioning</a>: 14 models</li>
-</ul>
-
 <h2>echo</h2>
 <table><tbody><tr><td>Name</td><td>Echo</td></tr><tr><td>Author</td><td>Benjamin Paine<br />Taproot<br />https://github.com/painebenjamin/taproot</td></tr><tr><td>License</td><td>Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)</td></tr><tr><td>Files</td><td>N/A</td></tr><tr><td>Minimum VRAM</td><td>N/A</td></tr></tbody></table>
 <h2>image-similarity</h2>
